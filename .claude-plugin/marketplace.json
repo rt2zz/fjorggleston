@@ -1,0 +1,13 @@
+{
+  "name": "fjorggleston",
+  "owner": {
+    "name": "Fjorn"
+  },
+  "plugins": [
+    {
+      "name": "excalidraw",
+      "source": "./plugins/excalidraw",
+      "description": "Generate architecture diagrams as .excalidraw files from codebase analysis"
+    }
+  ]
+}

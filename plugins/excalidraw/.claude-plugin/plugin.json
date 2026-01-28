@@ -1,0 +1,5 @@
+{
+  "name": "excalidraw",
+  "description": "Generate architecture diagrams as .excalidraw files from codebase analysis",
+  "version": "1.0.0"
+}
